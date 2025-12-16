@@ -1,0 +1,11 @@
+# AutoGen 0.4+ packages (latest API)
+autogen-agentchat>=0.4.0
+autogen-ext[anthropic]>=0.4.0
+
+# PostgreSQL with pgvector support
+psycopg[binary]>=3.1.0
+pgvector>=0.3.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+torch>=2.0.0
